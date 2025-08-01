@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eu te amo Maria Clara</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="logo">
+            
+            <img src="imagem/Logo-Netflix.png" alt="Logo" width="50px">
+        </div>
+        <nav>
+            <a href="inicio.html">Início</a>
+            <a href="#">Series</a>
+            <a href="#">Filmes</a>
+            <a href="favorito.html">Minha lista</a>
+        </nav>
+    </header>
+
+    <section class="banner">
+        <div class="conteudo">
+            <p class="titulo">André e Maria</p>
+            <p class="detalhes">
+                <span>14 DE JULHO - 2024 NOVA TEMPORADA </span>
+                <span class="stars">
+                    <i class="fa-solid fa-star" style="color: #f50000;"></i>
+                    <i class="fa-solid fa-star" style="color: #f50000;"></i>
+                    <i class="fa-solid fa-star" style="color: #f50000;"></i>
+                    <i class="fa-solid fa-star" style="color: #f50000;"></i>
+                    <i class="fa-solid fa-star" style="color: #f50000;"></i>
+                </span>
+            </p>
+
+            <p class="descricao">
+                Oi amor, eu sei que sempre falo que te amo, mas hoje eu senti vontade de falar de um jeito diferente porque você é tudo pra mim.
+                Desde que você entrou na minha vida, parece que tudo ficou mais leve e mais bonito. 
+                Eu amo cada detalhe seu, até os que você nem percebe que tem… seu sorriso, seu jeito de falar comigo. 
+                Você é meu lugar de paz e, ao mesmo tempo, onde meu coração dispara.
+                Obrigado por ser minha melhor parte. Eu te amo!
+            </p>
+
+            <div class="botoes">
+                <a href="inicio.html" class="btn-continuar">
+                    <i class="fa-solid fa-play" style="color: #000000;"></i> Continuar
+                </a>
+
+                <a href="favorito.html" class="btn-favorito">
+                    <i class="fa-solid fa-star" style="color: #000000;"></i> Favorito
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="Momentos">
+        <h2>Nossos Melhores Momentos</h2>
+        <div class="swiper momentos-swiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide"><img src="imagem/1.JPG" alt=""></div>
+                <div class="swiper-slide"><img src="imagem/festival.JPG" alt=""></div>
+                <div class="swiper-slide"><img src="imagem/funn.JPG" alt=""></div>
+                <div class="swiper-slide"><img src="imagem/felicidade.JPG" alt=""></div>
+                <div class="swiper-slide"><img src="imagem/felicidade2.JPG" alt=""></div>
+                <div class="swiper-slide"><img src="imagem/olhos.JPG" alt=""></div>      
+                <div class="swiper-slide"><img src="imagem/beijos.JPG" alt=""></div>
+                <div class="swiper-slide"><img src="imagem/sorriso.JPG" alt=""></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="rodape">
+        <p>2025 Feito Com Amor e Carinho</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+
+    <script>
+    document.addEventListener("DOMContentLoaded", function () {
+        const swiperEl = document.querySelectorAll('.momentos-swiper .swiper-slide');
+        const totalSlides = swiperEl.length;
+
+        const swiper = new Swiper('.momentos-swiper', {
+            loop: totalSlides > 4,
+            loopFillGroupWithBlank: true,
+            autoplay: {
+                delay: 2500,
+                disableOnInteraction: false
+            },
+            slidesPerView: 1,
+            spaceBetween: 10,
+            breakpoints: {
+                600: { slidesPerView: 2, spaceBetween: 15 },
+                900: { slidesPerView: 3, spaceBetween: 20 },
+                1200: { slidesPerView: 4, spaceBetween: 30 }
+            }
+        });
+    });
+    </script>
+</body>
+</html>

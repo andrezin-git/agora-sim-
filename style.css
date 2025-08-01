@@ -1,0 +1,334 @@
+/* ================== CSS Atualizado ================== */
+
+body {
+    margin: 0;
+    font-family: "roboto", sans-serif;
+    background-color: black;
+    color: white;
+}
+
+.cabecalho {
+    background-color: #141414;
+    padding: 1rem 1rem;
+    display: flex;
+    align-items: center;
+    align-content: center;
+    flex-direction: row;
+    gap: 30px;
+}
+
+.cabecalho nav {
+    margin-top: 0.5rem;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.cabecalho nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.banner {
+    position: relative;
+    background: url(imagem/14dejulho.JPG) no-repeat center center/cover;
+    padding: 200px 1rem 2rem;
+    background-size: cover;
+}
+
+.banner::after {
+    content: '';
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.747), rgba(0, 0, 0, 0.705));
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.conteudo {
+    position: relative;
+    max-width: 100%;
+    color: white;
+    z-index: 2;
+}
+
+.titulo {
+    font-family: "Great Vibes", cursive;
+    font-size: 40px;
+    margin: 0;
+}
+
+.detalhes {
+    margin: 10px 0;
+    font-size: 12px;
+    color: #ccc;
+}
+
+.descricao {
+    font-size: 11px;
+    line-height: 1.2;
+}
+
+.botoes button {
+    background: #fff;
+    color: black;
+    border: none;
+    padding: 10px 16px;
+    margin-right: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-favorito {
+    display: inline-block;
+    background: white;
+    color: black;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    text-decoration: none;
+    font-family: "roboto", sans-serif;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+.btn-favorito:hover {
+    background-color: #2e2525;
+    color: white;
+}
+
+.btn-favorito i {
+    margin-right: 8px;
+}
+
+.btn-continuar {
+    display: inline-block;
+    padding: 10px 16px;
+    background-color: white;
+    color: black;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-continuar:hover {
+    background-color: #2e2525;
+    color: white;
+}
+
+.Momentos {
+    padding: 40px 20px;
+    background: #000;
+    color: white;
+    text-align: center;
+}
+
+.Momentos h2 {
+    margin-bottom: 20px;
+}
+
+.momentos-swiper {
+    width: 100%;
+}
+
+.momentos-swiper .swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.momentos-swiper img {
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    object-fit: contain;
+    border-radius: 25px;
+    background-color: #000;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.1);
+    margin-bottom: 10px;
+}
+
+@media(min-width: 900px) {
+    .swiper-slide img {
+        width: 400px;
+    }
+}
+
+.rodape {
+    background-color: #fff9f900;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+    font-family: 'Great Vibes', cursive;
+    font-size: 20px;
+    letter-spacing: 1px;
+    margin-top: 40px;
+}
+
+.rodape p {
+    margin: 0;
+}
+
+.historia {
+    padding: 60px 20px;
+    background: linear-gradient(to bottom, #000000, #1a1a1a);
+    color: white;
+    text-align: center;
+    font-family: 'Great Vibes', cursive;
+}
+
+.historia h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+    color: #dfdfdf;
+}
+
+.historia-conteudo {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.historia-img {
+    width: 320px;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 0 20px rgba(255, 0, 0, 0.4);
+}
+
+.historia-texto {
+    max-width: 500px;
+    text-align: justify;
+    font-family: Arial, sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+}
+
+.swiper {
+    width: 100%;
+    padding-bottom: 20px;
+}
+
+.swiper-slide {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.swiper-slide img {
+    width: 100%;
+    height: auto;
+    max-height: 250px;
+    object-fit: contain;
+    border-radius: 25px;
+    background-color: #000;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.1);
+    margin-bottom: 10px;
+}
+
+/* ===== FAVORITOS: VOLTA AO ORIGINAL ===== */
+
+body.favoritos-page {
+    padding: 20px;
+}
+
+.favoritos-page h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    color: #eee0e0;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.favorito-momento {
+    background: linear-gradient(135deg, #1a1a1a 0%, #000000 100%);
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(245, 0, 0, 0.4);
+    padding: 20px;
+    margin-bottom: 30px;
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    flex-wrap: wrap;
+    color: white;
+}
+
+.favorito-momento img {
+    width: 220px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(245, 0, 0, 0.6);
+    background-color: #000;
+    flex-shrink: 0;
+}
+
+.favorito-momento video.favorito-video {
+    width: 320px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(245, 0, 0, 0.6);
+    background-color: #000;
+    flex-shrink: 0;
+}
+
+.favorito-momento-texto {
+    max-width: 600px;
+    font-size: 18px;
+    line-height: 1.6;
+    font-family: Arial, sans-serif;
+    text-align: justify;
+}
+
+.btn-voltar {
+    display: inline-block;
+    background: white;
+    color: black;
+    border-radius: 10px;
+    padding: 10px 16px;
+    font-weight: bold;
+    font-size: 14px;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 0.3s, color 0.3s;
+    margin-bottom: 40px;
+    font-family: "roboto", sans-serif;
+}
+
+.btn-voltar:hover {
+    background-color: #2e2525;
+    color: white;
+}
+
+@media (max-width: 700px) {
+    .favorito-momento {
+        flex-direction: column;
+    }
+
+    .favorito-momento img,
+    .favorito-momento video.favorito-video {
+        width: 100%;
+        height: auto;
+    }
+
+    .favorito-momento-texto {
+        max-width: 100%;
+    }
+
+    .banner {
+        padding: 100px 1rem 2rem;
+        background-size: contain;
+        background-position: center;
+    }
+}
